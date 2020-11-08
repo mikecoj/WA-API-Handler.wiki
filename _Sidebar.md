@@ -1,22 +1,22 @@
 * [Introduction](home)
 
-  * [Requirements](home##Requirements)
+  * [Requirements](home#Requirements)
 
-  * [Installation](home##Installation)
+  * [Installation](home#Installation)
 
-    * [Library Dependency](home###Library%20Dependency)
+    * [Library Dependency](home##Library%20Dependency)
 
-    * [Using Project Key](home###Using%20Project%20Key)
+    * [Using Project Key](home##Using%20Project%20Key)
 
   * [Usage](home##Usage)
 
-    * [Initialization](home###Initialization)
+    * [Initialization](home##Initialization)
     
-    * [Methods Declaration](home###Methods%20Declaration)
+    * [Methods Declaration](home##Methods%20Declaration)
 
-    * [Listening](home###Listening)
+    * [Listening](home##Listening)
 
-  * [Example](home##Example)
+  * [Example](home#Example)
 
 * [WA-API-Handler](WA-API-Handler)
 
