@@ -12,8 +12,6 @@ WA-API-Handler can be installed in two ways.
 - By adding the library as a dependency in the [`appsscript.json`](https://developers.google.com/apps-script/concepts/manifests) manifest file,
 - By using the project key of the library.
 
-<div id='instal-lib-depend'/>
-
 ## Library Dependency
 
 1. Open the script project in the Apps Script editor.
@@ -41,8 +39,6 @@ In the manifest file [`appsscript.json`](https://developers.google.com/apps-scri
 }
 ```
 
-<div id='instal-proj-key'/>
-
 ## Using Project Key
 
 1. Open the script project in the Apps Script editor.
@@ -52,16 +48,12 @@ In the manifest file [`appsscript.json`](https://developers.google.com/apps-scri
 
 # Usage
 
-<div id='usage-init'/>
-
 ## Initialization
 
 ```javascript
 const handler = WAAPIHandler.create();
 const app = handler();
 ```
-
-<div id='usage-method-decl'/>
 
 ## Methods Declaration
 
@@ -76,9 +68,6 @@ and sends back the value of "message" parmeter as a response.
 */
 app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res) => res.send(req.params.message));
 ```
-
-<div id='usage-listen'/>
-
 ## Listening
 
 **`app.listen()`**
@@ -88,8 +77,6 @@ Returns a function that runs every time **doGet/doPost** is called.
 ```javascript
 const doGet = app.listen();
 ```
-
-# Example
 
 Create a new Google App Script project and add the following code:
 
