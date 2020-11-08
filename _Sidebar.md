@@ -1,23 +1,25 @@
-* [Introduction](home)
-
-  * [Requirements](home#Requirements)
-
-  * [Installation](home#Installation)
-
-  * [Usage](home#Usage)
-
-  * [Example](home#Example)
-
-* [WA-API-Handler](WA-API-Handler)
-
-  * [Methods](WA-API-Handler#Methods)
-  
-  * [Detailed documentation](WA-API-Handler#Detailed%20documentation)
-
-* [Request](request)
-
-* [Response](response)
-
-  * [Methods](response#Methods)
-
-  * [Detailed documentation](response#Detailed%20documentation)
+- [Introduction](home)
+  - [Requirements](#requirements)
+  - [Installation](#installation)
+    - [Library Dependency](#library-dependency)
+    - [Using Project Key](#using-project-key)
+  - [Usage](#usage)
+    - [Initialization](#initialization)
+    - [Methods Declaration](#methods-declaration)
+    - [Listening](#listening)
+  - [Example](#example)
+- [WA-API-Handler](WA-API-Handler)
+  - [Methods](WA-API-Handler#methods)
+  - [Detailed documentation](WA-API-Handler#detailed-documentation)
+    - [get()](WA-API-Handler#getmethod-params-callback)
+    - [post()](WA-API-Handler#postmethod-params-callback)
+    - [listen()](WA-API-Handler#listen)
+    - [Parameter Object](WA-API-Handler#parameter-object)
+- [Request](request)
+- [Response](response)
+  - [Methods](response#methods)
+  - [Detailed documentation](response#detailed-documentation)
+    - [code()](response#codecode)
+    - [send()](response#sendmess)
+    - [end()](response#end)
+    - [Response Object](response#response-object)
