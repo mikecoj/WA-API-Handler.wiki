@@ -1,18 +1,18 @@
 > WA-API-Handler it's a Google App Script mini-library that helps to implement a
   REST API using Google Web App Deployment.
 
-## Requirements
+# Requirements
 
 WA-API-Handler uses **V8 Runtime** features. Make sure that your Google App Script project runs on **V8 Runtime** as well.
 
-## Installation
+# Installation
 
 WA-API-Handler can be installed in two ways.
 
 - By adding the library as a dependency in the [`appsscript.json`](https://developers.google.com/apps-script/concepts/manifests) manifest file,
 - By using the project key of the library.
 
-### Library Dependency
+## Library Dependency
 
 1. Open the script project in the Apps Script editor.
 2. Select **View** &gt; **Show project manifest.**
@@ -39,23 +39,23 @@ In the manifest file [`appsscript.json`](https://developers.google.com/apps-scri
 }
 ```
 
-### Using Project Key
+## Using Project Key
 
 1. Open the script project in the Apps Script editor.
 2. Select **Resources** &gt; **Libraries...**
 3. Add the project key `MGt8lWqnUOuuEinn9P7aMWDKJ-XLPX7pf` in the **Find a Library** input field and click **Select**.
 4. Select the last version of the library in the **Version** field.
 
-## Usage
+# Usage
 
-### Initialization
+## Initialization
 
 ```javascript
 const handler = WAAPIHandler.create();
 const app = handler();
 ```
 
-### Methods Declaration
+## Methods Declaration
 
 **`app.get()`**
 
@@ -69,7 +69,7 @@ and sends back the value of "message" parmeter as a response.
 app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res) => res.send(req.params.message));
 ```
 
-### Listening
+## Listening
 
 **`app.listen()`**
 
@@ -79,7 +79,7 @@ Returns a function that runs every time **doGet/doPost** is called.
 const doGet = app.listen();
 ```
 
-## Example
+# Example
 
 Create a new Google App Script project and add the following code:
 
