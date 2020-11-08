@@ -2,9 +2,9 @@
 
 | Method                                | Return type | Brief description            |
 | :------------------------------------ | :---------- | :--------------------------- |
-| [code\(code\)](response.md#code-code) | Object      | Sets HTTP code.              |
-| [send\(mess\)](response.md#send-mess) | Object      | Sets HTTP result message.    |
-| [end\(\)](response.md#end)            | Object      | Returns the Response Object. |
+| [code\(code\)](response#codecode) | Object      | Sets HTTP code.              |
+| [send\(mess\)](response#sendmess) | Object      | Sets HTTP result message.    |
+| [end\(\)](response#end)            | Object      | Returns the Response Object. |
 
 # Detailed documentation
 
