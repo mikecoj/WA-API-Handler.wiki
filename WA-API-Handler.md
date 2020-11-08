@@ -1,5 +1,3 @@
-# WA-API-Handler
-
 ## Methods
 
 <table>
