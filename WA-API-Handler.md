@@ -10,19 +10,19 @@
   </thead>
   <tbody>
     <tr>
-      <td style="text-align:left"><a href="wa-api-handler.md#get-method-params-callback">get(method, [params], callback)</a>
+      <td style="text-align:left"><a href="WA-API-Handler#getmethod-params-callback">get(method, [params], callback)</a>
       </td>
       <td style="text-align:left">void</td>
       <td style="text-align:left">Defines HTTP GET methods.</td>
     </tr>
     <tr>
-      <td style="text-align:left"><a href="wa-api-handler.md#post-method-params-callback">post(method, [params], callback)</a>
+      <td style="text-align:left"><a href="WA-API-Handler#postmethod-params-callback">post(method, [params], callback)</a>
       </td>
       <td style="text-align:left">void</td>
       <td style="text-align:left">Defines HTTP POST methods.</td>
     </tr>
     <tr>
-      <td style="text-align:left"><a href="wa-api-handler.md#listen">listen()</a>
+      <td style="text-align:left"><a href="WA-API-Handler#listen">listen()</a>
       </td>
       <td style="text-align:left">function</td>
       <td style="text-align:left">
