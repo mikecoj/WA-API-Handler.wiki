@@ -1,4 +1,4 @@
 - [Introduction](home)
-- [WA-API-Handler](wa-api-handler.md)
-- [Request](request.md)
-- [Response](response.md)
+- [WA-API-Handler](WA-API-Handler)
+- [Request](request)
+- [Response](response)
