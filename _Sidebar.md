@@ -10,6 +10,14 @@
 
 * [WA-API-Handler](WA-API-Handler)
 
+  * [Methods](WA-API-Handler#Methods)
+  
+  * [Detailed documentation](WA-API-Handler#Detailed%20documentation)
+
 * [Request](request)
 
 * [Response](response)
+
+  * [Methods](response#Methods)
+
+  * [Detailed documentation](response#Detailed%20documentation)
