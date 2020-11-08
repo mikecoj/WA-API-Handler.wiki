@@ -52,7 +52,7 @@ app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res
 | Name     | Type     | Description                                                           |
 | :------- | :------- | :-------------------------------------------------------------------- |
 | method   | String   | The name for the GET method.                                          |
-| params   | Array    | The array of [parameter objects](wa-api-handler.md#parameter-object). |
+| params   | Array    | The array of [parameter objects](WA-API-Handler#parameter-object). |
 | callback | Function | The callback function of the method.                                  |
 
 ## post\(method, \[params\], callback\)
