@@ -1,4 +1,4 @@
-## Methods
+# Methods
 
 | Method                                | Return type | Brief description            |
 | :------------------------------------ | :---------- | :--------------------------- |
@@ -6,9 +6,9 @@
 | [send\(mess\)](response.md#send-mess) | Object      | Sets HTTP result message.    |
 | [end\(\)](response.md#end)            | Object      | Returns the Response Object. |
 
-## Detailed documentation
+# Detailed documentation
 
-### code\(code\)
+## code\(code\)
 
 Sets the HTTP response code to the Response Object.
 
@@ -19,13 +19,13 @@ app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res
 });
 ```
 
-#### Parameters
+### Parameters
 
 | Name | Type   | Description                    |
 | :--- | :----- | :----------------------------- |
 | code | Number | The code of the HTTP response. |
 
-### send\(mess\)
+## send\(mess\)
 
 Adds the result message of the Response Object. If the Response object code is null, then it adds the response code 200.
 
@@ -36,13 +36,13 @@ app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res
 });
 ```
 
-#### Parameters
+### Parameters
 
 | Name | Type   | Description                                  |
 | :--- | :----- | :------------------------------------------- |
 | mess | String | The result message returned on HTTP request. |
 
-### end\(\)
+## end\(\)
 
 This method is used by[`app.listen()`](wa-api-handler.md#listen)method and returns a [Content service](https://developers.google.com/apps-script/guides/content) [`TextOutput`](https://developers.google.com/apps-script/reference/content/text-output)object, that has JSON MIME type.
 
@@ -69,11 +69,11 @@ end: () => {
 ...
 ```
 
-### Response Object
+## Response Object
 
 The response object is used to return the information about the request to the caller.
 
-#### Constructor
+### Constructor
 
 ```javascript
 {
@@ -83,7 +83,7 @@ The response object is used to return the information about the request to the c
 }
 ```
 
-#### Parameters
+### Parameters
 
 | Name   | Type    | Description                |
 | :----- | :------ | :------------------------- |
