@@ -77,6 +77,7 @@ Returns a function that runs every time **doGet/doPost** is called.
 ```javascript
 const doGet = app.listen();
 ```
+# Example
 
 Create a new Google App Script project and add the following code:
 
