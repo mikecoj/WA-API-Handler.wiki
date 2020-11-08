@@ -4,17 +4,17 @@
 
   * [Installation](home#Installation)
 
-    * [Library Dependency](home##Library%20Dependency)
+    * [Library Dependency](home#instal-lib-depend)
 
-    * [Using Project Key](home##Using%20Project%20Key)
+    * [Using Project Key](home#instal-proj-key)
 
-  * [Usage](home##Usage)
+  * [Usage](home#Usage)
 
-    * [Initialization](home##Initialization)
+    * [Initialization](home#usage-init)
     
-    * [Methods Declaration](home##Methods%20Declaration)
+    * [Methods Declaration](home#usage-method-decl)
 
-    * [Listening](home##Listening)
+    * [Listening](home#usage-listen)
 
   * [Example](home#Example)
 
