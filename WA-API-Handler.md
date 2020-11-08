@@ -1,4 +1,4 @@
-## Methods
+# Methods
 
 <table>
   <thead>
@@ -33,9 +33,9 @@
   </tbody>
 </table>
 
-## Detailed documentation
+# Detailed documentation
 
-### get\(method, \[params\], callback\)
+## get\(method, \[params\], callback\)
 
 Routes HTTP GET requests to the specified method or path with the specified callback functions.This method is similar to the [post\(\)](wa-api-handler.md#post-method-params-callback) method
 
@@ -47,7 +47,7 @@ app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res
 });
 ```
 
-#### Parameters
+### Parameters
 
 | Name     | Type     | Description                                                           |
 | :------- | :------- | :-------------------------------------------------------------------- |
@@ -55,7 +55,7 @@ app.get('test', [{ name: 'message', type: 'string', required: true }], (req, res
 | params   | Array    | The array of [parameter objects](wa-api-handler.md#parameter-object). |
 | callback | Function | The callback function of the method.                                  |
 
-### post\(method, \[params\], callback\)
+## post\(method, \[params\], callback\)
 
 Routes HTTP POST requests to the specified method or path with the specified callback functions.This method is similar to the [get\(\) ](wa-api-handler.md#get-method-params-callback)method
 
@@ -67,7 +67,7 @@ app.post('test', [{ name: 'message', type: 'string', required: true }], (req, re
 });
 ```
 
-#### Parameters
+### Parameters
 
 | Name     | Type     | Description                          |
 | :------- | :------- | :----------------------------------- |
@@ -75,7 +75,7 @@ app.post('test', [{ name: 'message', type: 'string', required: true }], (req, re
 | params   | Array    | The array of parameter objects.      |
 | callback | Function | The callback function of the method. |
 
-### listen\(\)
+## listen\(\)
 
 Returns a function that runs every time **doGet** or **doPost** are invoked whenever a HTTP request is made.
 
@@ -97,15 +97,15 @@ const doGet = app.listen();
 
 > More about the **doGet/doPost** functions, please visit the link: [https://developers.google.com/apps-script/guides/web](https://developers.google.com/apps-script/guides/web)
 
-### Parameter Object
+## Parameter Object
 
 The parameter object is used for defining the method parameter\(s\), as well as for validating the API call parameter\(s\).
 
-#### Constructor
+### Constructor
 
 `{ name: <String>, type: <String>, required: <true/false> }`
 
-#### Parameters
+### Parameters
 
 | Name     | Type    | Description                                                                               |
 | :------- | :------ | :---------------------------------------------------------------------------------------- |
